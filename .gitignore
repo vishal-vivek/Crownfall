@@ -52,3 +52,7 @@ Desktop.ini
 
 # Local Crownfall recovery backups
 /CrownfallBackups/
+/Assets/_Crownfall/Art/Medieval/RestrictedLocal/
+/Assets/_Crownfall/Art/Medieval/RestrictedLocal.meta
+/Assets/_Crownfall/GeneratedMedieval24/
+/Assets/_Crownfall/GeneratedMedieval24.meta

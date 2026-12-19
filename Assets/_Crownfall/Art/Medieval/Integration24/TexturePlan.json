@@ -1,0 +1,2453 @@
+{
+  "models": [
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/Buildings/BLD_001_TownCentre/BLD_001_TownCentre.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        },
+        {
+          "material": "CF_RoyalBanner_Red",
+          "texture": "94a7bf830f146b41ba8ad16b65c720905c7e2b241a6ad5ceed78e3252d219cc1.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_002_RedDeer/Death.fbx",
+      "maps": [
+        {
+          "material": "ANI_002_RedDeer_Material",
+          "texture": "f3c3e9b74790231857c52bbc2f91f11d43e389378dd615975928750b7a3bb129.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_002_RedDeer/Graze.fbx",
+      "maps": [
+        {
+          "material": "ANI_002_RedDeer_Material",
+          "texture": "f3c3e9b74790231857c52bbc2f91f11d43e389378dd615975928750b7a3bb129.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_002_RedDeer/Idle.fbx",
+      "maps": [
+        {
+          "material": "ANI_002_RedDeer_Material",
+          "texture": "f3c3e9b74790231857c52bbc2f91f11d43e389378dd615975928750b7a3bb129.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_002_RedDeer/Run.fbx",
+      "maps": [
+        {
+          "material": "ANI_002_RedDeer_Material",
+          "texture": "f3c3e9b74790231857c52bbc2f91f11d43e389378dd615975928750b7a3bb129.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_002_RedDeer/Walk.fbx",
+      "maps": [
+        {
+          "material": "ANI_002_RedDeer_Material",
+          "texture": "f3c3e9b74790231857c52bbc2f91f11d43e389378dd615975928750b7a3bb129.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_003_WildBoar/Attack.fbx",
+      "maps": [
+        {
+          "material": "ANI_003_WildBoar_Material",
+          "texture": "2fa09869a49738a37075b2464317e2ce9364233a239371394a9e8acfa6e2fbd1.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_003_WildBoar/Death.fbx",
+      "maps": [
+        {
+          "material": "ANI_003_WildBoar_Material",
+          "texture": "2fa09869a49738a37075b2464317e2ce9364233a239371394a9e8acfa6e2fbd1.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_003_WildBoar/Graze.fbx",
+      "maps": [
+        {
+          "material": "ANI_003_WildBoar_Material",
+          "texture": "2fa09869a49738a37075b2464317e2ce9364233a239371394a9e8acfa6e2fbd1.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_003_WildBoar/Idle.fbx",
+      "maps": [
+        {
+          "material": "ANI_003_WildBoar_Material",
+          "texture": "2fa09869a49738a37075b2464317e2ce9364233a239371394a9e8acfa6e2fbd1.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_003_WildBoar/Run.fbx",
+      "maps": [
+        {
+          "material": "ANI_003_WildBoar_Material",
+          "texture": "2fa09869a49738a37075b2464317e2ce9364233a239371394a9e8acfa6e2fbd1.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_003_WildBoar/Walk.fbx",
+      "maps": [
+        {
+          "material": "ANI_003_WildBoar_Material",
+          "texture": "2fa09869a49738a37075b2464317e2ce9364233a239371394a9e8acfa6e2fbd1.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_005_Sheep/Death.fbx",
+      "maps": [
+        {
+          "material": "ANI_005_Sheep_Material",
+          "texture": "1b697920705eb6c5fe8b205a0c86aceee8d6751f1a42fac77f07bba54ba7c40f.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_005_Sheep/Graze.fbx",
+      "maps": [
+        {
+          "material": "ANI_005_Sheep_Material",
+          "texture": "1b697920705eb6c5fe8b205a0c86aceee8d6751f1a42fac77f07bba54ba7c40f.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_005_Sheep/Idle.fbx",
+      "maps": [
+        {
+          "material": "ANI_005_Sheep_Material",
+          "texture": "1b697920705eb6c5fe8b205a0c86aceee8d6751f1a42fac77f07bba54ba7c40f.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_005_Sheep/Run.fbx",
+      "maps": [
+        {
+          "material": "ANI_005_Sheep_Material",
+          "texture": "1b697920705eb6c5fe8b205a0c86aceee8d6751f1a42fac77f07bba54ba7c40f.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_005_Sheep/Walk.fbx",
+      "maps": [
+        {
+          "material": "ANI_005_Sheep_Material",
+          "texture": "1b697920705eb6c5fe8b205a0c86aceee8d6751f1a42fac77f07bba54ba7c40f.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_006_GreyWolf/Attack.fbx",
+      "maps": [
+        {
+          "material": "ANI_006_GreyWolf_Material",
+          "texture": "5e284251cddc3e18cb24d7c58a891734e09d8f545e863a8e3fee4206f79b61eb.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_006_GreyWolf/Death.fbx",
+      "maps": [
+        {
+          "material": "ANI_006_GreyWolf_Material",
+          "texture": "5e284251cddc3e18cb24d7c58a891734e09d8f545e863a8e3fee4206f79b61eb.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_006_GreyWolf/Idle.fbx",
+      "maps": [
+        {
+          "material": "ANI_006_GreyWolf_Material",
+          "texture": "5e284251cddc3e18cb24d7c58a891734e09d8f545e863a8e3fee4206f79b61eb.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_006_GreyWolf/Run.fbx",
+      "maps": [
+        {
+          "material": "ANI_006_GreyWolf_Material",
+          "texture": "5e284251cddc3e18cb24d7c58a891734e09d8f545e863a8e3fee4206f79b61eb.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_006_GreyWolf/Walk.fbx",
+      "maps": [
+        {
+          "material": "ANI_006_GreyWolf_Material",
+          "texture": "5e284251cddc3e18cb24d7c58a891734e09d8f545e863a8e3fee4206f79b61eb.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_007_BrownBear/Attack.fbx",
+      "maps": [
+        {
+          "material": "ANI_007_BrownBear_Material",
+          "texture": "a38762f1488e3d1643239018d238eecf9f9355741fb390eb828749189270ce26.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_007_BrownBear/Death.fbx",
+      "maps": [
+        {
+          "material": "ANI_007_BrownBear_Material",
+          "texture": "a38762f1488e3d1643239018d238eecf9f9355741fb390eb828749189270ce26.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_007_BrownBear/Idle.fbx",
+      "maps": [
+        {
+          "material": "ANI_007_BrownBear_Material",
+          "texture": "a38762f1488e3d1643239018d238eecf9f9355741fb390eb828749189270ce26.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_007_BrownBear/Run.fbx",
+      "maps": [
+        {
+          "material": "ANI_007_BrownBear_Material",
+          "texture": "a38762f1488e3d1643239018d238eecf9f9355741fb390eb828749189270ce26.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_007_BrownBear/Walk.fbx",
+      "maps": [
+        {
+          "material": "ANI_007_BrownBear_Material",
+          "texture": "a38762f1488e3d1643239018d238eecf9f9355741fb390eb828749189270ce26.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_008_FreshwaterFish/Death.fbx",
+      "maps": [
+        {
+          "material": "ANI_008_FreshwaterFish_Material",
+          "texture": "86e2df233272b16a441a59e97290bbe197a3476cc543d59a7bf26e88c37fa5c9.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_008_FreshwaterFish/Idle.fbx",
+      "maps": [
+        {
+          "material": "ANI_008_FreshwaterFish_Material",
+          "texture": "86e2df233272b16a441a59e97290bbe197a3476cc543d59a7bf26e88c37fa5c9.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/AnimalsCavalry/Animals/ANI_008_FreshwaterFish/Swim.fbx",
+      "maps": [
+        {
+          "material": "ANI_008_FreshwaterFish_Material",
+          "texture": "86e2df233272b16a441a59e97290bbe197a3476cc543d59a7bf26e88c37fa5c9.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Civilian/Female/Idle.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Civilian/Female/Run.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Civilian/Female/Walk.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Civilian/Male/Idle.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Civilian/Male/Run.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Civilian/Male/Walk.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Gathering/Carry.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Gathering/Fish.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Gathering/Harvest.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Military/Archer/Attack_01.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Military/RoyalGuard/Attack_01.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Military/Spearman/Attack_01.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Military/Swordsman/Attack_01.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Military/Swordsman/Attack_02.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Military/Swordsman/Block.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Military/Swordsman/Death.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Military/Swordsman/Hit.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Military/Swordsman/Idle.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Military/Swordsman/Run.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Animations/Military/Swordsman/Walk.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Banners/CF_Reusable_Flying/CF_Reusable_Flying.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Banners/CF_Reusable_Hanging/CF_Reusable_Hanging.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Banners/CF_Reusable_Pennant/CF_Reusable_Pennant.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_002_House/BLD_002_House.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_003_Warehouse/BLD_003_Warehouse.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_004_LumberCamp/BLD_004_LumberCamp.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_005_MiningCamp/BLD_005_MiningCamp.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_006_QuarryCamp/BLD_006_QuarryCamp.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_007_Mill/BLD_007_Mill.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_008_Farm/BLD_008_Farm.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_012_CultivatedSoil.001",
+          "texture": "ae73e96e90d72a6a53c00266f07faf43cff3764f40b155b804d2e0d5da1588b6.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_009_LivestockPen/BLD_009_LivestockPen.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_011_CompactedEarth.001",
+          "texture": "d7098de6bf76ffcd91a16049efa704958a88c3a69d3dce6d4efa445c1606878d.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_010_Marketplace/BLD_010_Marketplace.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_011_CompactedEarth.001",
+          "texture": "d7098de6bf76ffcd91a16049efa704958a88c3a69d3dce6d4efa445c1606878d.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_011_Blacksmith/BLD_011_Blacksmith.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_012_University/BLD_012_University.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        },
+        {
+          "material": "CF_RoyalBanner_Red",
+          "texture": "94a7bf830f146b41ba8ad16b65c720905c7e2b241a6ad5ceed78e3252d219cc1.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_013_Barracks/BLD_013_Barracks.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        },
+        {
+          "material": "CF_RoyalBanner_Red",
+          "texture": "94a7bf830f146b41ba8ad16b65c720905c7e2b241a6ad5ceed78e3252d219cc1.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_014_ArcheryRange/BLD_014_ArcheryRange.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        },
+        {
+          "material": "CF_RoyalBanner_Red",
+          "texture": "94a7bf830f146b41ba8ad16b65c720905c7e2b241a6ad5ceed78e3252d219cc1.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_015_Stable/BLD_015_Stable.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        },
+        {
+          "material": "CF_RoyalBanner_Red",
+          "texture": "94a7bf830f146b41ba8ad16b65c720905c7e2b241a6ad5ceed78e3252d219cc1.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_016_SiegeWorkshop/BLD_016_SiegeWorkshop.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        },
+        {
+          "material": "CF_RoyalBanner_Red",
+          "texture": "94a7bf830f146b41ba8ad16b65c720905c7e2b241a6ad5ceed78e3252d219cc1.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_017_WoodenWall/BLD_017_WoodenWall.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_001_WeatheredOak.001",
+          "texture": "4a1d842951bd1b75ad6b34b00f5c0070e2ab4303447509d584c67a994b710053.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_018_WoodenGate/BLD_018_WoodenGate.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_001_WeatheredOak.001",
+          "texture": "4a1d842951bd1b75ad6b34b00f5c0070e2ab4303447509d584c67a994b710053.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_019_StoneWall/BLD_019_StoneWall.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_020_StoneGate/BLD_020_StoneGate.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        },
+        {
+          "material": "CF_RoyalBanner_Red",
+          "texture": "94a7bf830f146b41ba8ad16b65c720905c7e2b241a6ad5ceed78e3252d219cc1.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_021_Watchtower/BLD_021_Watchtower.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        },
+        {
+          "material": "CF_RoyalBanner_Red",
+          "texture": "94a7bf830f146b41ba8ad16b65c720905c7e2b241a6ad5ceed78e3252d219cc1.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_022_Castle/BLD_022_Castle.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        },
+        {
+          "material": "CF_RoyalBanner_Red",
+          "texture": "94a7bf830f146b41ba8ad16b65c720905c7e2b241a6ad5ceed78e3252d219cc1.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Buildings/BLD_023_Dock/BLD_023_Dock.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_001_WeatheredOak.001",
+          "texture": "4a1d842951bd1b75ad6b34b00f5c0070e2ab4303447509d584c67a994b710053.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Characters/CHR_003_Militia/Model/CHR_003_Militia_Rigged.fbx",
+      "maps": [
+        {
+          "material": "CHR_003_Militia_Material",
+          "texture": "dd7d9ca6bf56e1175e118e5b2739d3f2985aa959eeda731a70dd291de6397d10.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Characters/CHR_006_LightSpearman/Model/CHR_006_LightSpearman_Rigged.fbx",
+      "maps": [
+        {
+          "material": "CHR_006_LightSpearman_Material",
+          "texture": "1ff246c0448da747c263e63b25d7ffd021e2018d52af878ca0c790c4e846afd7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Characters/CHR_007_RoyalPikeman/Model/CHR_007_RoyalPikeman_Rigged.fbx",
+      "maps": [
+        {
+          "material": "CHR_007_RoyalPikeman_Material",
+          "texture": "fcd6caa73036f8eb626e7be41d00aa0ba5769e956c0da54db2b637520fe1a609.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Characters/CHR_008_RoyalGuard/Model/CHR_008_RoyalGuard_Rigged.fbx",
+      "maps": [
+        {
+          "material": "CHR_008_RoyalGuard_Material",
+          "texture": "2009324fadf83e66d0181d3ec6b0d8ea89e178092f0f1d373f98c99380d4f24c.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Characters/CHR_009_LightArcher/Model/CHR_009_LightArcher_Rigged.fbx",
+      "maps": [
+        {
+          "material": "CHR_009_LightArcher_Material",
+          "texture": "dc8b007ae5f686a209de74ea361a8e2aca7dce836b59dfa6ceb9ca796384003a.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Characters/CHR_010_EliteLongbowman/Model/CHR_010_EliteLongbowman_Rigged.fbx",
+      "maps": [
+        {
+          "material": "CHR_010_EliteLongbowman_Material",
+          "texture": "ce9b5761e933aaaa40ac44332df7611e442ef1a661cbb84ba21e95fb166860f8.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Characters/CHR_011_Crossbowman/Model/CHR_011_Crossbowman_Rigged.fbx",
+      "maps": [
+        {
+          "material": "CHR_011_Crossbowman_Material",
+          "texture": "2b1492de809935ad146cceec36c3a9b853dfff505f8ca1304072ff0ddb0aa680.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Characters/CHR_012_LightCavalryRider/Model/CHR_012_LightCavalryRider_Rigged.fbx",
+      "maps": [
+        {
+          "material": "CHR_012_LightCavalryRider_Material",
+          "texture": "a0b0bd52db3488b6e658f77208c6ae4ae42f303df91fd5655b81e524b7c3940a.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Characters/Infantry_01_Rigged.fbx",
+      "maps": [
+        {
+          "material": "Crownfall_Infantry_01",
+          "texture": "42ac71c79831b685c4a19812d62f7e0e482f107e0e4b3bf8c37f8334bdd1f95d.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Female/BasketGathering.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material.024",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Female/Construction.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material.021",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Female/Cultivation.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material.017",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Female/Fishing.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material.019",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Female/GoldMining.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material.015",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Female/Harvesting.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material.018",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Female/Hunting.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material.020",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Female/Repair.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material.022",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Female/SackCarry.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material.025",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Female/Shepherding.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material.023",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Female/StoneMining.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material.016",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Female/WoodCarry.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material.014",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Female/Woodcutting.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material.013",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Male/BasketGathering.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.027",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Male/Construction.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.024",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Male/Cultivation.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.020",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Male/Fishing.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.022",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Male/GoldMining.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.018",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Male/Harvesting.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.021",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Male/Hunting.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.023",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Male/Repair.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.025",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Male/SackCarry.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.028",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Male/Shepherding.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.026",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Male/StoneMining.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.019",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Male/WoodCarry.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.017",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/CivilianActivities/Male/Woodcutting.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.016",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_001_TownCentre_Stage1/BLD_001_TownCentre_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_001_TownCentre_Stage2/BLD_001_TownCentre_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_002_House_Stage1/BLD_002_House_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_002_House_Stage2/BLD_002_House_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_003_Warehouse_Stage1/BLD_003_Warehouse_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_003_Warehouse_Stage2/BLD_003_Warehouse_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_004_LumberCamp_Stage1/BLD_004_LumberCamp_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_004_LumberCamp_Stage2/BLD_004_LumberCamp_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_005_MiningCamp_Stage1/BLD_005_MiningCamp_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_005_MiningCamp_Stage2/BLD_005_MiningCamp_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_006_QuarryCamp_Stage1/BLD_006_QuarryCamp_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_006_QuarryCamp_Stage2/BLD_006_QuarryCamp_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_007_Mill_Stage1/BLD_007_Mill_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_007_Mill_Stage2/BLD_007_Mill_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_008_Farm_Stage1/BLD_008_Farm_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_012_CultivatedSoil.001",
+          "texture": "ae73e96e90d72a6a53c00266f07faf43cff3764f40b155b804d2e0d5da1588b6.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_008_Farm_Stage2/BLD_008_Farm_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_012_CultivatedSoil.001",
+          "texture": "ae73e96e90d72a6a53c00266f07faf43cff3764f40b155b804d2e0d5da1588b6.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_009_LivestockPen_Stage1/BLD_009_LivestockPen_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_011_CompactedEarth.001",
+          "texture": "d7098de6bf76ffcd91a16049efa704958a88c3a69d3dce6d4efa445c1606878d.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_009_LivestockPen_Stage2/BLD_009_LivestockPen_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_011_CompactedEarth.001",
+          "texture": "d7098de6bf76ffcd91a16049efa704958a88c3a69d3dce6d4efa445c1606878d.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_010_Marketplace_Stage1/BLD_010_Marketplace_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_011_CompactedEarth.001",
+          "texture": "d7098de6bf76ffcd91a16049efa704958a88c3a69d3dce6d4efa445c1606878d.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_010_Marketplace_Stage2/BLD_010_Marketplace_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_011_CompactedEarth.001",
+          "texture": "d7098de6bf76ffcd91a16049efa704958a88c3a69d3dce6d4efa445c1606878d.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_011_Blacksmith_Stage1/BLD_011_Blacksmith_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_011_Blacksmith_Stage2/BLD_011_Blacksmith_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_012_University_Stage1/BLD_012_University_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_012_University_Stage2/BLD_012_University_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_013_Barracks_Stage1/BLD_013_Barracks_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_013_Barracks_Stage2/BLD_013_Barracks_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_014_ArcheryRange_Stage1/BLD_014_ArcheryRange_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_014_ArcheryRange_Stage2/BLD_014_ArcheryRange_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_015_Stable_Stage1/BLD_015_Stable_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_015_Stable_Stage2/BLD_015_Stable_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_016_SiegeWorkshop_Stage1/BLD_016_SiegeWorkshop_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_016_SiegeWorkshop_Stage2/BLD_016_SiegeWorkshop_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_017_WoodenWall_Stage2/BLD_017_WoodenWall_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_001_WeatheredOak.001",
+          "texture": "4a1d842951bd1b75ad6b34b00f5c0070e2ab4303447509d584c67a994b710053.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_018_WoodenGate_Stage2/BLD_018_WoodenGate_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_001_WeatheredOak.001",
+          "texture": "4a1d842951bd1b75ad6b34b00f5c0070e2ab4303447509d584c67a994b710053.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_019_StoneWall_Stage1/BLD_019_StoneWall_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_019_StoneWall_Stage2/BLD_019_StoneWall_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_020_StoneGate_Stage2/BLD_020_StoneGate_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_021_Watchtower_Stage1/BLD_021_Watchtower_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_021_Watchtower_Stage2/BLD_021_Watchtower_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_022_Castle_Stage1/BLD_022_Castle_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_022_Castle_Stage2/BLD_022_Castle_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_023_Dock_Stage1/BLD_023_Dock_Stage1.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_001_WeatheredOak.001",
+          "texture": "4a1d842951bd1b75ad6b34b00f5c0070e2ab4303447509d584c67a994b710053.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Construction/BLD_023_Dock_Stage2/BLD_023_Dock_Stage2.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_001_WeatheredOak.001",
+          "texture": "4a1d842951bd1b75ad6b34b00f5c0070e2ab4303447509d584c67a994b710053.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Dependencies/NativeAnimations/Female/Female_Carry_WithSkin.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Dependencies/NativeAnimations/Female/Female_Idle_WithSkin.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Dependencies/NativeAnimations/Female/Female_Run_WithSkin.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Dependencies/NativeAnimations/Female/Female_Walk_WithSkin.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Dependencies/NativeAnimations/Male/Male_Carry_WithSkin.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.002",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Dependencies/NativeAnimations/Male/Male_Idle_WithSkin.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.002",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Dependencies/NativeAnimations/Male/Male_Run_WithSkin.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.002",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Dependencies/NativeAnimations/Male/Male_Walk_WithSkin.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.002",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_002_Pine/ENV_002_Pine.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_003_Birch/ENV_003_Birch.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_004_DeadTree/ENV_004_DeadTree.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_001_WeatheredOak.001",
+          "texture": "4a1d842951bd1b75ad6b34b00f5c0070e2ab4303447509d584c67a994b710053.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_005_Bush/ENV_005_Bush.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_006_BerryBush/ENV_006_BerryBush.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_007_Grass/ENV_007_Grass.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_008_TallGrass/ENV_008_TallGrass.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_009_Reeds/ENV_009_Reeds.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_010_Flowers/ENV_010_Flowers.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_011_Wheat/ENV_011_Wheat.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_012_SmallRock/ENV_012_SmallRock.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_013_MediumRock/ENV_013_MediumRock.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_014_LargeRock/ENV_014_LargeRock.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_016_StoneDeposit/ENV_016_StoneDeposit.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_017_Stump/ENV_017_Stump.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_001_WeatheredOak.001",
+          "texture": "4a1d842951bd1b75ad6b34b00f5c0070e2ab4303447509d584c67a994b710053.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_018_FallenLog/ENV_018_FallenLog.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_001_WeatheredOak.001",
+          "texture": "4a1d842951bd1b75ad6b34b00f5c0070e2ab4303447509d584c67a994b710053.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_019_LogPile/ENV_019_LogPile.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_001_WeatheredOak.001",
+          "texture": "4a1d842951bd1b75ad6b34b00f5c0070e2ab4303447509d584c67a994b710053.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_020_Crate/ENV_020_Crate.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_002_TimberPlanks.001",
+          "texture": "c672579927d53acd2743eef8708015d2e73ffa95a0ec86f646cc8f3235243e7c.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_021_Barrel/ENV_021_Barrel.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_002_TimberPlanks.001",
+          "texture": "c672579927d53acd2743eef8708015d2e73ffa95a0ec86f646cc8f3235243e7c.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_022_Haystack/ENV_022_Haystack.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_005_Thatch.001",
+          "texture": "9f67afe7017f92713ae61b50f7a4e37dcea4d0ccf006006ff405a5cb3c3141e9.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_023_Fence/ENV_023_Fence.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_001_WeatheredOak.001",
+          "texture": "4a1d842951bd1b75ad6b34b00f5c0070e2ab4303447509d584c67a994b710053.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_024_Signpost/ENV_024_Signpost.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_001_WeatheredOak.001",
+          "texture": "4a1d842951bd1b75ad6b34b00f5c0070e2ab4303447509d584c67a994b710053.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_025_Well/ENV_025_Well.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_003_RoughStone.001",
+          "texture": "5ca47790dba363ca9f06534ff66eca84b236abadb3c194864d986e3f32ae8e92.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_026_GrassTerrain/ENV_026_GrassTerrain.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_010_Grass.001",
+          "texture": "4e6273db4b7c7642fe81d978753d729c68b5a77fa65a86ef4283c7fc821ed9dc.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_027_DirtTerrain/ENV_027_DirtTerrain.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_011_CompactedEarth.001",
+          "texture": "d7098de6bf76ffcd91a16049efa704958a88c3a69d3dce6d4efa445c1606878d.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_028_FarmTerrain/ENV_028_FarmTerrain.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_012_CultivatedSoil.001",
+          "texture": "ae73e96e90d72a6a53c00266f07faf43cff3764f40b155b804d2e0d5da1588b6.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_029_RockyTerrain/ENV_029_RockyTerrain.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_030_WaterSurface/ENV_030_WaterSurface.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Environment/ENV_031_Shoreline/ENV_031_Shoreline.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_011_CompactedEarth.001",
+          "texture": "d7098de6bf76ffcd91a16049efa704958a88c3a69d3dce6d4efa445c1606878d.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Naval/NAV_001_FishingBoat/NAV_001_FishingBoat.fbx",
+      "maps": [
+        {
+          "material": "CF_RoyalSail_Red_Material",
+          "texture": "fd169121f821048f723678db7b9777a4d20eddbb721b5bbfd4a7a4869a4a3288.png"
+        },
+        {
+          "material": "CF_MAT_002_TimberPlanks.001",
+          "texture": "c672579927d53acd2743eef8708015d2e73ffa95a0ec86f646cc8f3235243e7c.png"
+        },
+        {
+          "material": "CF_MAT_002_TimberPlanks",
+          "texture": "c672579927d53acd2743eef8708015d2e73ffa95a0ec86f646cc8f3235243e7c.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Naval/NAV_002_TransportShip/NAV_002_TransportShip.fbx",
+      "maps": [
+        {
+          "material": "CF_RoyalSail_Red_Material",
+          "texture": "fd169121f821048f723678db7b9777a4d20eddbb721b5bbfd4a7a4869a4a3288.png"
+        },
+        {
+          "material": "CF_MAT_002_TimberPlanks.001",
+          "texture": "c672579927d53acd2743eef8708015d2e73ffa95a0ec86f646cc8f3235243e7c.png"
+        },
+        {
+          "material": "CF_MAT_002_TimberPlanks",
+          "texture": "c672579927d53acd2743eef8708015d2e73ffa95a0ec86f646cc8f3235243e7c.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Naval/NAV_003_Warship/NAV_003_Warship.fbx",
+      "maps": [
+        {
+          "material": "CF_RoyalSail_Red_Material",
+          "texture": "fd169121f821048f723678db7b9777a4d20eddbb721b5bbfd4a7a4869a4a3288.png"
+        },
+        {
+          "material": "CF_MAT_001_WeatheredOak.001",
+          "texture": "4a1d842951bd1b75ad6b34b00f5c0070e2ab4303447509d584c67a994b710053.png"
+        },
+        {
+          "material": "CF_MAT_001_WeatheredOak",
+          "texture": "4a1d842951bd1b75ad6b34b00f5c0070e2ab4303447509d584c67a994b710053.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Resources/RES_002_MeatBundle/RES_002_MeatBundle.fbx",
+      "maps": [
+        {
+          "material": "CF_RES_002_MeatBundle",
+          "texture": "38768a0b02d8b588c9effb08994be053eb23353cc1d6bdc6a111fef1e40dab8a.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Resources/RES_003_FishBasket/RES_003_FishBasket.fbx",
+      "maps": [
+        {
+          "material": "CF_RES_003_FishBasket",
+          "texture": "0f6d3e1fdc60fd8d5f77fb74f876fbcff65c6ca79f38ff166a390cd65dddaec0.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Resources/RES_004_GoldOreBasket/RES_004_GoldOreBasket.fbx",
+      "maps": [
+        {
+          "material": "CF_RES_004_GoldOreBasket",
+          "texture": "1ab96472d0f318350a0cde8f0829ac08dc00ef022a5c29e1ed4cef7d8c9ee125.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Resources/RES_005_StoneBasket/RES_005_StoneBasket.fbx",
+      "maps": [
+        {
+          "material": "CF_RES_005_StoneBasket",
+          "texture": "1727828d821d6a3e63ed90a81a116b2bce3aadedd3cc341e49cb943290227cdb.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Resources/RES_006_WheatBundle/RES_006_WheatBundle.fbx",
+      "maps": [
+        {
+          "material": "CF_RES_006_WheatBundle",
+          "texture": "37b645fb87a09a11f1cff3727dfb4afd22360f70237d84f80499434bfbc43390.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Shields/Accessories/ACC_001_ArrowQuiver.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Shields/Accessories/ACC_002_BoltPouch.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Shields/Shields/SHD_002_KiteShield.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Shields/Shields/SHD_003_RoyalShield.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Siege/SGE_001_BatteringRam/SGE_001_BatteringRam.fbx",
+      "maps": [
+        {
+          "material": "CF_RoyalSail_Red_Material",
+          "texture": "fd169121f821048f723678db7b9777a4d20eddbb721b5bbfd4a7a4869a4a3288.png"
+        },
+        {
+          "material": "CF_MAT_007_ForgedIron.001",
+          "texture": "f791f46a1d71772d01b3404bbbd50def63c3b27c9f3e96031252922e0c8d8483.png"
+        },
+        {
+          "material": "CF_MAT_007_ForgedIron",
+          "texture": "f791f46a1d71772d01b3404bbbd50def63c3b27c9f3e96031252922e0c8d8483.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Siege/SGE_002_Catapult/SGE_002_Catapult.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_002_TimberPlanks.001",
+          "texture": "c672579927d53acd2743eef8708015d2e73ffa95a0ec86f646cc8f3235243e7c.png"
+        },
+        {
+          "material": "CF_RoyalSail_Red_Material",
+          "texture": "fd169121f821048f723678db7b9777a4d20eddbb721b5bbfd4a7a4869a4a3288.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Siege/SGE_003_Ballista/SGE_003_Ballista.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_002_TimberPlanks.001",
+          "texture": "c672579927d53acd2743eef8708015d2e73ffa95a0ec86f646cc8f3235243e7c.png"
+        },
+        {
+          "material": "CF_RoyalSail_Red_Material",
+          "texture": "fd169121f821048f723678db7b9777a4d20eddbb721b5bbfd4a7a4869a4a3288.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Tools/Accessories/ACC_003_Basket.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Tools/Accessories/ACC_004_Sack.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Tools/Accessories/ACC_005_WoodBundle.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Tools/Tools/TLS_001_Axe.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Tools/Tools/TLS_002_Pickaxe.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Tools/Tools/TLS_003_Hoe.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Tools/Tools/TLS_004_Sickle.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Tools/Tools/TLS_005_FishingNet.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Tools/Tools/TLS_006_HuntingBow.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Tools/Tools/TLS_007_Hammer.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Tools/Tools/TLS_008_Mallet.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Tools/Tools/TLS_009_ShepherdStaff.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Weapons/Projectiles/PRJ_001_Arrow.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Weapons/Projectiles/PRJ_002_Bolt.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Weapons/Weapons/WPN_002_LongSword.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Weapons/Weapons/WPN_003_GreatSword.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Weapons/Weapons/WPN_004_Spear.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Weapons/Weapons/WPN_005_Pike.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Weapons/Weapons/WPN_006_Lance.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Weapons/Weapons/WPN_007_ShortBow.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Weapons/Weapons/WPN_008_LongBow.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/BulkLibrary/Weapons/Weapons/WPN_009_Crossbow.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/Characters/CHR_001_MaleVillager/Model/CHR_001_MaleVillager_Rigged.fbx",
+      "maps": [
+        {
+          "material": "CHR_001_MaleVillager_Material.002",
+          "texture": "91698c47040108aec3e04c19428ec32776c089d7cd50c25ae27a221c3db70f32.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/Characters/CHR_002_FemaleVillager/Model/CHR_002_FemaleVillager_Rigged.fbx",
+      "maps": [
+        {
+          "material": "CHR_002_FemaleVillager_Material",
+          "texture": "aaf07d73ffd9a50f78c443b922947c52a6f4fe54095c3fee5b5ab417cfb85af7.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/Characters/CHR_005_RoyalSwordsman/Model/CHR_005_RoyalSwordsman_Rigged.fbx",
+      "maps": [
+        {
+          "material": "CHR_005_RoyalSwordsman_Material",
+          "texture": "3a12f5fe6e43a68b76c99c78a9872d0e9a073524b7dc1eed206908362ed20aca.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/Environment/ENV_001_Oak/ENV_001_Oak.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/Environment/ENV_015_GoldDeposit/ENV_015_GoldDeposit.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/Resources/RES_001_ProduceBasket/RES_001_ProduceBasket.fbx",
+      "maps": [
+        {
+          "material": "CF_RES_001_ProduceBasket",
+          "texture": "9d9a85f7397fc51a56886d3b1f4e283805345a5a64b1ef7e2421daab0da4531e.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/Shields/Shields/SHD_001_RoundShield.fbx",
+      "maps": []
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/Siege/SGE_004_Trebuchet/SGE_004_Trebuchet.fbx",
+      "maps": [
+        {
+          "material": "CF_MAT_002_TimberPlanks.001",
+          "texture": "c672579927d53acd2743eef8708015d2e73ffa95a0ec86f646cc8f3235243e7c.png"
+        },
+        {
+          "material": "CF_RoyalSail_Red_Material",
+          "texture": "fd169121f821048f723678db7b9777a4d20eddbb721b5bbfd4a7a4869a4a3288.png"
+        }
+      ]
+    },
+    {
+      "path": "Assets/_Crownfall/Art/Medieval/Weapons/Weapons/WPN_001_ShortSword.fbx",
+      "maps": []
+    }
+  ],
+  "issues": [
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\Buildings\\BLD_001_TownCentre\\BLD_001_TownCentre.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_004_LimePlaster.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\Buildings\\BLD_001_TownCentre\\BLD_001_TownCentre.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\Buildings\\BLD_001_TownCentre\\BLD_001_TownCentre.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\Buildings\\BLD_001_TownCentre\\BLD_001_TownCentre.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\Buildings\\BLD_001_TownCentre\\BLD_001_TownCentre.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_006_ClayRoofTiles.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\Buildings\\BLD_001_TownCentre\\BLD_001_TownCentre.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_013_FactionRed.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_002_House\\BLD_002_House.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_004_LimePlaster.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_002_House\\BLD_002_House.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_002_House\\BLD_002_House.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_002_House\\BLD_002_House.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_002_House\\BLD_002_House.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_005_Thatch.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_003_Warehouse\\BLD_003_Warehouse.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_003_Warehouse\\BLD_003_Warehouse.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_003_Warehouse\\BLD_003_Warehouse.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_003_Warehouse\\BLD_003_Warehouse.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_006_ClayRoofTiles.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_004_LumberCamp\\BLD_004_LumberCamp.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_004_LumberCamp\\BLD_004_LumberCamp.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_004_LumberCamp\\BLD_004_LumberCamp.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_004_LumberCamp\\BLD_004_LumberCamp.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_005_Thatch.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_005_MiningCamp\\BLD_005_MiningCamp.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_005_MiningCamp\\BLD_005_MiningCamp.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_005_MiningCamp\\BLD_005_MiningCamp.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_005_MiningCamp\\BLD_005_MiningCamp.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_005_Thatch.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_006_QuarryCamp\\BLD_006_QuarryCamp.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_006_QuarryCamp\\BLD_006_QuarryCamp.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_006_QuarryCamp\\BLD_006_QuarryCamp.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_006_QuarryCamp\\BLD_006_QuarryCamp.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_005_Thatch.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_007_Mill\\BLD_007_Mill.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_004_LimePlaster.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_007_Mill\\BLD_007_Mill.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_007_Mill\\BLD_007_Mill.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_007_Mill\\BLD_007_Mill.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_007_Mill\\BLD_007_Mill.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_006_ClayRoofTiles.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_007_Mill\\BLD_007_Mill.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_009_Linen.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_008_Farm\\BLD_008_Farm.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_009_LivestockPen\\BLD_009_LivestockPen.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_009_LivestockPen\\BLD_009_LivestockPen.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_005_Thatch.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_009_LivestockPen\\BLD_009_LivestockPen.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_010_Marketplace\\BLD_010_Marketplace.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_010_Marketplace\\BLD_010_Marketplace.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_013_FactionRed.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_010_Marketplace\\BLD_010_Marketplace.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_010_Marketplace\\BLD_010_Marketplace.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_009_Linen.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_010_Marketplace\\BLD_010_Marketplace.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_014_FactionBlue.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_011_Blacksmith\\BLD_011_Blacksmith.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_011_Blacksmith\\BLD_011_Blacksmith.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_011_Blacksmith\\BLD_011_Blacksmith.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_011_Blacksmith\\BLD_011_Blacksmith.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_006_ClayRoofTiles.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_012_University\\BLD_012_University.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_004_LimePlaster.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_012_University\\BLD_012_University.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_012_University\\BLD_012_University.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_012_University\\BLD_012_University.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_012_University\\BLD_012_University.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_006_ClayRoofTiles.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_012_University\\BLD_012_University.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_014_FactionBlue.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_013_Barracks\\BLD_013_Barracks.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_004_LimePlaster.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_013_Barracks\\BLD_013_Barracks.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_013_Barracks\\BLD_013_Barracks.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_013_Barracks\\BLD_013_Barracks.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_013_Barracks\\BLD_013_Barracks.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_006_ClayRoofTiles.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_013_Barracks\\BLD_013_Barracks.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_013_FactionRed.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_014_ArcheryRange\\BLD_014_ArcheryRange.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_014_ArcheryRange\\BLD_014_ArcheryRange.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_014_ArcheryRange\\BLD_014_ArcheryRange.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_014_ArcheryRange\\BLD_014_ArcheryRange.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_005_Thatch.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_014_ArcheryRange\\BLD_014_ArcheryRange.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_009_Linen.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_014_ArcheryRange\\BLD_014_ArcheryRange.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_013_FactionRed.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_015_Stable\\BLD_015_Stable.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_015_Stable\\BLD_015_Stable.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_015_Stable\\BLD_015_Stable.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_015_Stable\\BLD_015_Stable.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_005_Thatch.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_016_SiegeWorkshop\\BLD_016_SiegeWorkshop.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_016_SiegeWorkshop\\BLD_016_SiegeWorkshop.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_016_SiegeWorkshop\\BLD_016_SiegeWorkshop.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_016_SiegeWorkshop\\BLD_016_SiegeWorkshop.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_006_ClayRoofTiles.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_018_WoodenGate\\BLD_018_WoodenGate.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_018_WoodenGate\\BLD_018_WoodenGate.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_020_StoneGate\\BLD_020_StoneGate.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_021_Watchtower\\BLD_021_Watchtower.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_021_Watchtower\\BLD_021_Watchtower.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_006_ClayRoofTiles.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_021_Watchtower\\BLD_021_Watchtower.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_013_FactionRed.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_022_Castle\\BLD_022_Castle.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_006_ClayRoofTiles.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_022_Castle\\BLD_022_Castle.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_022_Castle\\BLD_022_Castle.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_022_Castle\\BLD_022_Castle.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_022_Castle\\BLD_022_Castle.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_013_FactionRed.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_023_Dock\\BLD_023_Dock.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Buildings\\BLD_023_Dock\\BLD_023_Dock.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_001_TownCentre_Stage2\\BLD_001_TownCentre_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_004_LimePlaster.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_001_TownCentre_Stage2\\BLD_001_TownCentre_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_002_House_Stage2\\BLD_002_House_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_004_LimePlaster.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_002_House_Stage2\\BLD_002_House_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_003_Warehouse_Stage2\\BLD_003_Warehouse_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_003_Warehouse_Stage2\\BLD_003_Warehouse_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_004_LumberCamp_Stage2\\BLD_004_LumberCamp_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_004_LumberCamp_Stage2\\BLD_004_LumberCamp_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_005_MiningCamp_Stage2\\BLD_005_MiningCamp_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_005_MiningCamp_Stage2\\BLD_005_MiningCamp_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_006_QuarryCamp_Stage2\\BLD_006_QuarryCamp_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_006_QuarryCamp_Stage2\\BLD_006_QuarryCamp_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_007_Mill_Stage2\\BLD_007_Mill_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_004_LimePlaster.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_007_Mill_Stage2\\BLD_007_Mill_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_009_LivestockPen_Stage2\\BLD_009_LivestockPen_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_010_Marketplace_Stage2\\BLD_010_Marketplace_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_011_Blacksmith_Stage2\\BLD_011_Blacksmith_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_012_University_Stage2\\BLD_012_University_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_004_LimePlaster.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_012_University_Stage2\\BLD_012_University_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_013_Barracks_Stage2\\BLD_013_Barracks_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_004_LimePlaster.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_013_Barracks_Stage2\\BLD_013_Barracks_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_014_ArcheryRange_Stage2\\BLD_014_ArcheryRange_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_014_ArcheryRange_Stage2\\BLD_014_ArcheryRange_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_015_Stable_Stage2\\BLD_015_Stable_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_015_Stable_Stage2\\BLD_015_Stable_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_016_SiegeWorkshop_Stage2\\BLD_016_SiegeWorkshop_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_016_SiegeWorkshop_Stage2\\BLD_016_SiegeWorkshop_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_021_Watchtower_Stage2\\BLD_021_Watchtower_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Construction\\BLD_023_Dock_Stage2\\BLD_023_Dock_Stage2.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Environment\\ENV_017_Stump\\ENV_017_Stump.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Environment\\ENV_020_Crate\\ENV_020_Crate.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Environment\\ENV_021_Barrel\\ENV_021_Barrel.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Environment\\ENV_024_Signpost\\ENV_024_Signpost.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Environment\\ENV_025_Well\\ENV_025_Well.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Environment\\ENV_025_Well\\ENV_025_Well.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_005_Thatch.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Naval\\NAV_001_FishingBoat\\NAV_001_FishingBoat.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Naval\\NAV_001_FishingBoat\\NAV_001_FishingBoat.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_008_Leather"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Naval\\NAV_001_FishingBoat\\NAV_001_FishingBoat.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Naval\\NAV_002_TransportShip\\NAV_002_TransportShip.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Naval\\NAV_002_TransportShip\\NAV_002_TransportShip.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Naval\\NAV_003_Warship\\NAV_003_Warship.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_013_FactionRed.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Naval\\NAV_003_Warship\\NAV_003_Warship.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Naval\\NAV_003_Warship\\NAV_003_Warship.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Siege\\SGE_001_BatteringRam\\SGE_001_BatteringRam.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Siege\\SGE_001_BatteringRam\\SGE_001_BatteringRam.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_002_TimberPlanks.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Siege\\SGE_002_Catapult\\SGE_002_Catapult.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Siege\\SGE_002_Catapult\\SGE_002_Catapult.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Siege\\SGE_002_Catapult\\SGE_002_Catapult.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Siege\\SGE_003_Ballista\\SGE_003_Ballista.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Siege\\SGE_003_Ballista\\SGE_003_Ballista.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Siege\\SGE_003_Ballista\\SGE_003_Ballista.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_008_Leather"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\BulkLibrary\\Siege\\SGE_003_Ballista\\SGE_003_Ballista.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\Siege\\SGE_004_Trebuchet\\SGE_004_Trebuchet.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_003_RoughStone.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\Siege\\SGE_004_Trebuchet\\SGE_004_Trebuchet.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_001_WeatheredOak.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\Siege\\SGE_004_Trebuchet\\SGE_004_Trebuchet.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron.001"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\Siege\\SGE_004_Trebuchet\\SGE_004_Trebuchet.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_007_ForgedIron"
+    },
+    {
+      "path": "D:\\Projects\\Crownfall\\Assets\\_Crownfall\\Art\\Medieval\\Siege\\SGE_004_Trebuchet\\SGE_004_Trebuchet.fbx",
+      "issue": "Missing or ambiguous diffuse video: CF_MAT_008_Leather"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Prefabs=217; Rebuilt=217; Errors=0; Findings=3
+Review untextured material: ENV_015_GoldDeposit/ENV_015_GoldDeposit/CF_GoldOre_BrightYellow
+Bound basket to profiled left hand: Female_BasketGathering
+Bound basket to profiled left hand: Male_BasketGathering
